@@ -17,6 +17,9 @@ cd ..
 ## Batch Mode (for running events)
 `./Build/app/G4_QPIX -n 1 macros/Am241_init.mac`
 
+## For more 
+`./Build/app/G4_QPIX --help`
+
 # About Macros
 ## Config  
 This macro contains all the variables related to detector dimensions and other important variables for simulation. 
