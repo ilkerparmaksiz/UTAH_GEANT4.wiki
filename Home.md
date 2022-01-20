@@ -3,7 +3,8 @@
 [GEANT4_10.06.p03](https://geant4.web.cern.ch/support/download_archive)
 
 # Installation
-`cd Build \n`
+`cd Build 
+\n`
 `cmake ..`
 `make -j4`
 if everything is successful
