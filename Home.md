@@ -3,14 +3,13 @@
 [GEANT4_10.06.p03](https://geant4.web.cern.ch/support/download_archive)
 
 # Installation
-'''
+```
 cd Build 
-cmake ..
+cmake 
 make -j4
-
 if everything is successful
 cd ..
-'''
+```
 # Run
 ## Graphical Mode (for making sure geometry looks good)
 `./Build/app/G4_QPIX -i macros/Am241_init.mac`
