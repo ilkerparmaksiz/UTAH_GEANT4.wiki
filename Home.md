@@ -5,7 +5,7 @@
 # Installation
 ```
 cd Build 
-cmake 
+cmake ..
 make -j4
 if everything is successful
 cd ..
