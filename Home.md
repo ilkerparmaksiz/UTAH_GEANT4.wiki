@@ -1,8 +1,7 @@
 # Prerequisites
-```
-[ROOT](https://root.cern/install/)
+
+[ROOT](https://root.cern/install/)<br>
 [GEANT4_10.06.p03](https://geant4.web.cern.ch/support/download_archive)
-```
 # Installation
 ```
 cd Build 
