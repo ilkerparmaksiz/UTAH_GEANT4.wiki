@@ -20,8 +20,15 @@ cd ..
 # About Macros
 ## config File 
 This macro contains all the variables related to detector dimensions and other important variables for simulation. 
-`for more check--> macros/Am241_config.mac`
 
-##_init macros
+```
+Example
+macros/Am241_config.mac 
+```
+
+## init macros
 This macro registers all the actions that your detector needs to run and config file(above) is needed to be included in order your changes to be simulated.
-`Example macros/Am241_init.mac`
+```
+Example 
+macros/Am241_init.mac
+```
