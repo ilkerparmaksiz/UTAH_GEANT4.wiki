@@ -1,7 +1,7 @@
 # Prerequisites
 
 [ROOT](https://root.cern/install/)<br>
-[GEANT4_10.06.p03](https://geant4.web.cern.ch/support/download_archive)
+[GEANT4(latest version recommended)](https://geant4.web.cern.ch/support/download_archive)
 # Installation
 ```
 cd Build 
@@ -14,7 +14,7 @@ cd ..
 ## Graphical Mode (for making sure geometry looks good)
 `./Build/app/G4_QPIX -i macros/Am241_init.mac`
 
-## Batch Mode (for running events)
+## Batch Mode (For simulation large number of events)
 `./Build/app/G4_QPIX -n 1 macros/Am241_init.mac`
 
 ## For more 
@@ -23,7 +23,7 @@ cd ..
 # About Macros
 ## Config  
 This macro contains all the variables related to detector dimensions and other important variables for simulation. 
-
+Note: You have to modify following line  with your path in config file. "/QPIX/Action/RunAction/root_output <Your Path>"  in order to save a root file.
 ```
 Example
 macros/Am241_config.mac 
@@ -35,3 +35,4 @@ This macro registers all the actions that your detector needs to run and config 
 Example 
 macros/Am241_init.mac
 ```
+Note: It is for sure that simulation will work with following init files Am241_init.mac, and electron_init.macro, yet rest of the macro files needs modification.
